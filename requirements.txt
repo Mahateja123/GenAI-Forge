@@ -1,0 +1,6 @@
+pandas
+numpy
+scikit-learn
+streamlit
+mysql-connector-python
+openai
